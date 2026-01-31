@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Nueva Factura</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../estilos/estilo3.css">
+    <link rel="stylesheet" href="../estilos/estilo.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <div class="header">
+            <span class="back">←</span>
+            <h1>Nueva Factura</h1>
+            <span class="save">Guardar</span>
+        </div>
+
+        <!-- Información del cliente -->
+        <div class="section">
+            <p class="section-label">INFORMACIÓN DEL CLIENTE</p>
+
+            <label>Seleccionar Cliente</label>
+            <div class="select-box">
+                <input type="text" placeholder="Busca un cliente...">
+                <span class="arrow">⌄</span>
+            </div>
+        </div>
+
+        <!-- Cronología -->
+        <div class="section">
+            <p class="section-label">CRONOLOGÍA</p>
+
+            <div class="row">
+                <div>
+                    <label>Emisión</label>
+                    <input type="date">
+                </div>
+
+                <div>
+                    <label>Vencimiento</label>
+                    <input type="date">
+                </div>
+            </div>
+        </div>
+
+        <!-- Detalle del servicio -->
+        <div class="section">
+            <p class="section-label">DETALLE DEL SERVICIO</p>
+
+            <label>Concepto / Descripción</label>
+            <textarea placeholder="Ej. Consultoría mensual de marketing digital..."></textarea>
+        </div>
+
+        <!-- Totales -->
+        <div class="totals">
+            <div class="totals-row">
+                <span>Monto Subtotal</span>
+                <strong>$ 0.00</strong>
+            </div>
+
+            <div class="totals-row">
+                <span>Impuestos (IGV 18%)</span>
+                <strong>$ 0.00</strong>
+            </div>
+
+            <hr>
+
+            <div class="totals-row total">
+                <span>Total a Cobrar</span>
+                <strong>$ 0.00</strong>
+            </div>
+        </div>
+
+        <!-- Botón -->
+        <button class="btn">
+            🧾 Emitir Factura
+        </button>
+
+        <p class="footer-text">
+            Al emitir, se notificará automáticamente al cliente vía email.
+        </p>
+
+
+        <!-- Bottom Nav -->
+        <nav class="nav">
+            <button class="active"><a href="../index.html"><span>🏠 Inicio</span></a></button>
+            <button><a href="../paginas/reg_cliente.html"><span>👤 Clientes</span></a></button>
+            <button><a href="../paginas/factura.html">🧾<span>Facturas</span></a></button>
+            <button><a href="../paginas/facturas_vencidas.html">📊<span>Reportes</span></a></button>
+        </nav>
+
+    </div>
+
+</body>
+
+</html>
